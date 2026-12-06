@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>EvanForge — AI &amp; Developer Tooling Team</title>
+<meta name="description" content="EvanForge is a team building small, sharp AI and developer tools. Open source, browser-based, no accounts." />
+<meta name="theme-color" content="#08070e" />
+<meta name="color-scheme" content="dark" />
+<link rel="icon" href="favicon.ico" sizes="any" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="EvanForge" />
+<meta property="og:description" content="A team building AI and developer tools. Open source, browser-based, no accounts." />
+<meta property="og:image" content="MainTheme.jpg" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@300;400;500&family=Noto+Sans+SC:wght@300;400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+<script>
+  /* Marks that JS is available, so reveal-on-scroll styles only apply then.
+     Without this, content would stay invisible if the script fails. */
+  document.documentElement.classList.add('js');
+</script>
+</head>
+<body>
+<a class="skip" href="#library">Skip to tool index</a>
+
+<div class="grain" aria-hidden="true"></div>
+
+<header class="top" id="top">
+  <div class="top__inner">
+    <a class="brand" href="#top" aria-label="EvanForge home">
+      <svg class="brand__mark" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
+        <defs>
+          <linearGradient id="ef-grad" x1="0" y1="1" x2="1" y2="0">
+            <stop offset="0" stop-color="#8FA9F5" />
+            <stop offset="0.52" stop-color="#C3A9FF" />
+            <stop offset="1" stop-color="#FFB9A6" />
+          </linearGradient>
+        </defs>
+        <path d="M4 25.5C9.5 15 17.5 10.5 25 12.2c4.6 1 8.2 4.2 10.6 7.6" fill="none" stroke="url(#ef-grad)" stroke-width="2.6" stroke-linecap="round" />
+        <path d="M5.5 31.5h29" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" opacity=".5" />
+        <circle cx="30.5" cy="11" r="2.2" fill="#FFB9A6" />
+      </svg>
+      <span class="brand__text">EvanForge</span>
+    </a>
+
+    <!-- NAVIGATION: add new pages by copying any <a> below -->
+    <nav class="nav" aria-label="Main">
+      <a href="#library">Tools</a>
+      <a href="#ai">AI</a>
+      <a href="#workbench">Workbench</a>
+      <a href="#team">Team</a>
+      <!-- <a href="#contact">Contact</a> -->
+      <a class="nav__slot" href="#" data-reserved title="Reserved - drop a new page link here" aria-label="Reserved navigation slot"><span>+</span></a>
+    </nav>
+
+    <div class="top__actions">
+      <button class="cmdk" type="button" data-open-palette aria-label="Search tools">
+        <svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M10.6 10.6 14 14" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+        <span>Search</span>
+        <kbd data-kbd>⌘K</kbd>
+      </button>
+      <a class="top__gh" href="https://github.com/evanforge-dev" target="_blank" rel="noreferrer noopener" aria-label="GitHub">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+      </a>
+      <button class="burger" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </div>
+  <div class="top__progress" aria-hidden="true"><i></i></div>
+</header>
+
+<div class="mnav" id="mobile-nav" hidden>
+  <a href="#library">Tools</a>
+  <a href="#ai">AI</a>
+  <a href="#workbench">Workbench</a>
+  <a href="#team">Team</a>
+  <!-- <a href="#contact">Contact</a> -->
+  <a class="mnav__slot" href="#" data-reserved>+ New page</a>
+</div>
+
+<main>
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero__bg" aria-hidden="true"></div>
+    <div class="hero__scrim" aria-hidden="true"></div>
+
+    <div class="hero__body shell">
+      <p class="eyebrow reveal"><i class="pulse"></i>AI &amp; DEVELOPER TOOLING</p>
+
+      <h1 class="hero__title reveal">
+        <span class="line">We build the</span>
+        <span class="line"><em>small tools</em> we use.</span>
+      </h1>
+
+      <p class="hero__lede reveal">
+        EvanForge is a small team working on AI and developer utilities:
+        encoding, inspection, conversion and measurement.
+        Everything we ship runs in your browser, open source, with no account and no tracking.
+      </p>
+
+      <div class="hero__cta reveal">
+        <a class="btn btn--solid" href="#library">See the tools
+          <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v12M3.5 9.5 8 14l4.5-4.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <button class="btn btn--ghost" type="button" data-open-palette>
+          <kbd data-kbd>⌘K</kbd> Search
+        </button>
+      </div>
+
+      <ul class="stats reveal" id="stats">
+        <li><span class="stats__n" data-count="tools">0</span><span class="stats__l">Tools</span></li>
+        <li><span class="stats__n" data-count="team">0</span><span class="stats__l">Members</span></li>
+        <li><span class="stats__n" data-count="0">0</span><span class="stats__l">Dependencies</span></li>
+        <li><span class="stats__n" data-count="0">0</span><span class="stats__l">Trackers</span></li>
+      </ul>
+    </div>
+
+    <div class="scrollhint" aria-hidden="true"><span></span></div>
+  </section>
+
+  <!-- LIBRARY -->
+  <section class="sec sec--library" id="library">
+    <div class="shell">
+      <header class="sec__head reveal">
+        <span class="sec__no">01</span>
+        <h2 class="sec__title">Tool <em>index</em></h2>
+        <p class="sec__desc">
+          Everything the team has built. Items marked
+          <b class="chip chip--live">Live</b> open in the workbench and run entirely client-side.
+        </p>
+      </header>
+
+      <div class="index reveal">
+        <aside class="rail">
+          <div class="rail__field">
+            <svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M10.6 10.6 14 14" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+            <input id="toolSearch" type="search" placeholder="Filter by name or tag…" aria-label="Filter tools" autocomplete="off" spellcheck="false" />
+          </div>
+          <ul class="rail__cats" id="catList"></ul>
+          <p class="rail__count"><b id="visCount">0</b> of <span id="totCount">0</span> shown</p>
+        </aside>
+
+        <div class="index__list" id="toolList"></div>
+      </div>
+
+      <p class="index__empty" id="indexEmpty" hidden>No tools matched. Try a different term, or <button type="button" class="linkish" data-reset>clear the filter</button>.</p>
+    </div>
+  </section>
+
+  <!-- AI -->
+  <section class="sec sec--ai" id="ai">
+    <div class="hero__bg hero__bg--ai" aria-hidden="true"></div>
+    <div class="hero__scrim hero__scrim--ai" aria-hidden="true"></div>
+
+    <div class="shell">
+      <header class="sec__head reveal">
+        <span class="sec__no">02</span>
+        <h2 class="sec__title">Built for <em>AI work</em></h2>
+        <p class="sec__desc">
+          Utilities for the parts of an LLM pipeline that are awkward to do by hand:
+          counting tokens, pricing a prompt, inspecting a payload, splitting a document.
+        </p>
+      </header>
+
+      <div class="aigrid" id="aiGrid"></div>
+    </div>
+  </section>
+
+  <!-- WORKBENCH -->
+  <section class="sec sec--workbench" id="workbench">
+    <div class="shell">
+      <header class="sec__head reveal">
+        <span class="sec__no">03</span>
+        <h2 class="sec__title">The <em>workbench</em></h2>
+        <p class="sec__desc">
+          Live tools open here, in the browser. Output is computed on-device
+          and never leaves the tab.
+        </p>
+      </header>
+
+      <div class="bench reveal">
+        <div class="bench__tabs" id="benchTabs" role="tablist" aria-label="Workbench tools"></div>
+        <div class="bench__stage" id="benchStage"></div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- CONTACT -->
+  <section class="sec sec--about" id="contact">
+    <div class="hero__bg hero__bg--about" aria-hidden="true"></div>
+    <div class="hero__scrim hero__scrim--about" aria-hidden="true"></div>
+
+    <div class="shell">
+      <header class="sec__head reveal">
+        <span class="sec__no">04</span>
+        <h2 class="sec__title">Get in <em>touch</em></h2>
+        <p class="sec__desc">
+          Bug reports, a tool you want built, or a patch you want to send — all welcome.
+        </p>
+      </header>
+
+      <div class="about reveal">
+        <p class="about__lead">
+          We build in the open. Every tool we ship is open source, runs locally in your browser,
+          and can be forked and changed by anyone.
+        </p>
+
+        <dl class="about__facts">
+          <div><dt>Stack</dt><dd>Static HTML, CSS and vanilla JS. No framework, no bundler, no runtime dependencies.</dd></div>
+          <div><dt>Data</dt><dd>Nothing is uploaded, logged or stored. All computation happens in the browser tab.</dd></div>
+          <div><dt>Layout</dt><dd>Pages are plain HTML files — copy a template, drop it in, link it from the nav.</dd></div>
+          <div><dt>License</dt><dd>GNU GPL v3. Fork it, extend it, ship it.</dd></div>
+        </dl>
+
+        <ul class="docs__list">
+          <li><a href="https://github.com/evanforge-dev" target="_blank" rel="noreferrer noopener"><b>GitHub</b><span>Source code, issues and pull requests</span><i>↗</i></a></li>
+          <li><a href="mailto:contact@evanforge.org"><b>Email</b><span>contact@evanforge.org</span><i>↗</i></a></li>
+          <li><a href="README.md" target="_blank" rel="noreferrer"><b>README</b><span>Project overview and local setup</span><i>↗</i></a></li>
+          <li><a href="LICENSE" target="_blank" rel="noreferrer"><b>License</b><span>GNU General Public License v3</span><i>↗</i></a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="shell">
+    <div class="foot__top">
+      <p class="foot__mark">EvanForge</p>
+      <p class="foot__clock"><span id="clock">--:--:--</span> <i>local</i></p>
+    </div>
+    <div class="foot__rule" aria-hidden="true"></div>
+    <div class="foot__bottom">
+      <p>AI &amp; developer tooling, built in the open.</p>
+      <p class="foot__legal">No cookies · No tracking · <a href="LICENSE">GPLv3</a></p>
+    </div>
+  </div>
+</footer>
+
+<!-- COMMAND PALETTE -->
+<div class="palette" id="palette" hidden>
+  <div class="palette__scrim" data-close-palette></div>
+  <div class="palette__panel" role="dialog" aria-modal="true" aria-label="Search tools">
+    <div class="palette__field">
+      <svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M10.6 10.6 14 14" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+      <input id="paletteInput" type="text" placeholder="Search tools, categories and tags…" autocomplete="off" spellcheck="false" />
+      <kbd>ESC</kbd>
+    </div>
+    <ul class="palette__list" id="paletteList"></ul>
+    <p class="palette__hint"><kbd>↑</kbd><kbd>↓</kbd> select · <kbd>↵</kbd> open · <kbd>ESC</kbd> close</p>
+  </div>
+</div>
+
+<!-- TOOL MODAL -->
+<div class="modal" id="modal" hidden>
+  <div class="modal__scrim" data-close-modal></div>
+  <div class="modal__panel" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <header class="modal__head">
+      <div>
+        <p class="modal__kicker" id="modalKicker"></p>
+        <h3 class="modal__title" id="modalTitle"></h3>
+      </div>
+      <button class="modal__close" type="button" data-close-modal aria-label="Close">
+        <svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 4 8 8M12 4l-8 8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+      </button>
+    </header>
+    <div class="modal__body" id="modalBody"></div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="data/tools.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
+
